@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RGVOLT aspiradora de mano</title>
+<meta name="claude:search" content="Landing de venta de la aspiradora de mano inalámbrica RGVOLT, en grafito con botón amarillo. El visitante ve fotos del producto en el auto, el sofá y el escritorio, elige un pack con descuento y filtros extra, ve el vídeo de uso, una comparativa con fotos frente a una aspiradora genérica, accesorios incluidos, preguntas frecuentes, un cupón emergente y un pie con boletín. Página de producto de tienda online tipo Shopify en blanco, verde oscuro y rojo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1513);--soft:light-dark(#f3f6f4,#16201d);--ink:light-dark(#151c1b,#eef3f1);--mute:light-dark(#4f5b58,#a8b6b2);
+--co:#123c2e;--tx:light-dark(#123c2e,#8fd0b0);--hot:#1f4804;--red:#dd003f;--badge:#284750;--sel:light-dark(#cee8e6,#1d3a37);--line:light-dark(#e1e6e3,#26332f);--card:light-dark(#ffffff,#121b18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Host Grotesk",system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+a{color:inherit}
+img,svg{max-width:100%}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02em}
+h1{font-size:clamp(32px,4.4vw,50px)}
+h2{font-size:clamp(28px,3.6vw,44px)}
+h3{font-size:20px;font-weight:800;letter-spacing:-.01em}
+p{margin:0}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+
+/* barra superior */
+.ann{background:linear-gradient(90deg,#000,#ff1828 50%,#000);color:#fff;font-size:14px;font-weight:600;overflow:hidden;white-space:nowrap}
+.ann div{display:inline-flex;gap:48px;padding:9px 0;animation:mq 26s linear infinite}
+.ann span{display:inline-flex;align-items:center;gap:8px}
+.ann span::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:24px;padding:12px max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:24px;letter-spacing:-.03em;text-decoration:none;margin-right:auto}
+.logo svg{width:34px;height:34px}
+nav{display:flex;gap:22px;font-weight:600;font-size:15px}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
+@media(max-width:860px){nav{display:none}}
+.cartb{display:flex;align-items:center;gap:8px;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:700;min-height:44px}
+.cartb b{background:var(--red);color:#fff;border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:13px}
+
+/* cuenta atras */
+.timer{background:radial-gradient(at 50% 0,rgba(220,184,100,.18),transparent 65%),var(--co);color:#fff;padding:10px 16px;display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;font-weight:600}
+.timer .t{display:flex;gap:6px}
+.timer .t span{background:#fffaf0;color:#163b2e;font-weight:800;border-radius:8px;padding:4px 8px;font-size:20px;min-width:44px;text-align:center;font-variant-numeric:tabular-nums}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:901px){.hero>div:first-child{position:sticky;top:96px}}
+.stage{background:#e6e7ea;border-radius:28px;position:relative;overflow:hidden;aspect-ratio:1/1}
+.stage img{display:block;width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;top:18px;left:18px;background:var(--red);color:#fff;font-weight:800;border-radius:999px;padding:8px 16px;font-size:15px}
+.thumbs{display:flex;gap:10px;margin-top:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.thumbs button{flex:none;width:76px;height:76px;border-radius:14px;border:2px solid var(--line);padding:0;overflow:hidden;background:var(--soft);scroll-snap-align:start}
+.thumbs button[aria-current=true]{border-color:var(--tx)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.new{display:inline-block;font-weight:700;color:var(--tx);background:var(--soft);border-radius:999px;padding:6px 14px;font-size:14px;margin-bottom:14px}
+.lead{font-size:18px;color:var(--mute);margin-top:14px;max-width:56ch}
+.ben{list-style:none;padding:0;margin:22px 0;display:grid;gap:12px}
+.ben li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:start}
+.ben svg{width:36px;height:36px;padding:7px;border-radius:10px;background:var(--soft);color:var(--tx)}
+.stock{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px;margin-bottom:14px}
+.stock i{width:10px;height:10px;border-radius:50%;background:#19b45a;box-shadow:0 0 0 4px #19b45a33}
+.packs{display:grid;gap:12px}
+.pack{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:14px;align-items:center;text-align:left;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:18px;padding:16px;position:relative;width:100%}
+.pack[aria-pressed=true]{border-color:var(--ink);background:var(--sel)}
+.pack .dot{width:22px;height:22px;border-radius:50%;border:2px solid var(--mute)}
+.pack[aria-pressed=true] .dot{border:7px solid var(--tx)}
+.pack strong{font-size:18px;display:block}
+.pack small{display:block;color:var(--mute);font-size:14px}
+.pack .gift{color:var(--tx);font-weight:600}
+.pack .pr{text-align:right}
+.pack .pr b{font-size:22px;display:block;font-weight:800}
+.pack .pr s{color:var(--red);font-size:14px}
+.pack .off{position:absolute;top:-11px;right:16px;background:var(--badge);color:#fff;font-size:13px;font-weight:800;border-radius:999px;padding:2px 10px}
+.buy{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:16px;background:var(--hot);color:#fff;border:0;border-radius:8px;padding:18px;font-size:19px;font-weight:800;min-height:56px;box-shadow:0 8px 0 #0f2a02;transition:transform .1s}
+.buy:active{transform:translateY(4px);box-shadow:0 4px 0 #0f2a02}
+.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+.trust div{text-align:center;font-size:14px;font-weight:600;background:var(--soft);border-radius:14px;padding:12px 6px}
+.trust svg{width:26px;height:26px;color:var(--tx);display:block;margin:0 auto 4px}
+.sample{font-size:13px;color:var(--mute);margin-top:10px}
+
+/* pasos */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.step .n{width:44px;height:44px;border-radius:50%;background:var(--co);color:#fff;display:grid;place-items:center;font-weight:800;font-size:20px;margin-bottom:14px}
+.step p{color:var(--mute);margin-top:8px}
+
+/* especificaciones */
+.specs{background:var(--co);color:#fff}
+.specs .lead{color:#d5e6de}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:34px}
+@media(max-width:860px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fig{border-top:3px solid #ffffff55;padding-top:14px}
+.fig b{display:block;font-size:clamp(36px,5vw,60px);font-weight:800;line-height:1;letter-spacing:-.03em}
+.fig span{color:#d5e6de;font-size:15px}
+.tech{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:34px}
+@media(max-width:760px){.tech{grid-template-columns:minmax(0,1fr)}}
+.tech div{background:#ffffff14;border-radius:20px;padding:22px}
+.tech p{color:#d5e6de;margin-top:8px}
+
+/* usos */
+.uses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+@media(max-width:760px){.uses{grid-template-columns:minmax(0,1fr)}}
+.use{background:var(--soft);border-radius:22px;overflow:hidden;margin:0;display:flex;flex-direction:column}
+.use img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.use figcaption{padding:18px 20px 22px;display:grid;gap:8px}
+.use p{color:var(--mute);font-size:15px}
+
+/* comparativa */
+.cmp{margin-top:30px;border:2px solid var(--line);border-radius:22px;overflow:hidden}
+.cmp .row{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--line)}
+.cmp .row:first-child{border-top:0;font-weight:800}
+.cmp .row>div{padding:14px 16px}
+.cmp .row>div:nth-child(2){background:var(--soft);font-weight:700}
+.cmp .row:first-child>div:nth-child(2){background:var(--co);color:#fff}
+.cmp .row>div:nth-child(3){color:var(--mute)}
+@media(max-width:560px){.cmp .row>div{padding:12px 10px;font-size:14px}}
+.yes{color:var(--tx)}
+
+/* caja */
+.box{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:860px){.box{grid-template-columns:minmax(0,1fr)}}
+.inc{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.inc li{background:var(--soft);border-radius:14px;padding:12px 14px;font-weight:600;display:flex;gap:10px;align-items:center}
+.inc li b{color:var(--tx);font-weight:800}
+.flat{width:100%;height:auto;border-radius:24px;display:block}
+
+/* reseñas */
+.rev{border:2px dashed var(--line);border-radius:24px;padding:clamp(24px,4vw,44px);margin-top:28px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center}
+@media(max-width:640px){.rev{grid-template-columns:minmax(0,1fr)}}
+.rev svg{width:84px;height:84px;color:var(--tx)}
+.rev p{color:var(--mute);margin-top:8px;max-width:62ch}
+
+/* faq */
+.faq{margin-top:28px;display:grid;gap:10px;max-width:860px}
+details{background:var(--soft);border-radius:16px;padding:0 20px}
+summary{cursor:pointer;font-weight:700;font-size:17px;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+summary::after{content:"+";font-size:24px;line-height:1;color:var(--tx);font-weight:800}
+details[open] summary::after{content:"–"}
+details p{padding-bottom:18px;color:var(--mute)}
+
+/* cierre */
+.final{background:var(--ink);color:var(--bg);text-align:center}
+.final .lead{color:inherit;opacity:.8;margin-inline:auto}
+.final .buy{max-width:420px;margin:26px auto 0}
+.guar{display:inline-flex;align-items:center;gap:12px;margin-top:22px;font-weight:700}
+.guar svg{width:40px;height:40px;color:#8fd0b0}
+
+footer{padding:36px max(5vw,16px);border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:16px}
+
+/* barra fija */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--bg);border-top:1px solid var(--line);padding:10px max(5vw,16px);display:flex;align-items:center;gap:14px;transform:translateY(110%);transition:transform .25s}
+.sticky.on{transform:none}
+.sticky div{margin-right:auto;font-size:14px;line-height:1.3}
+.sticky b{font-size:18px;display:block}
+.sticky .buy{width:auto;margin:0;padding:12px 22px;font-size:16px;min-height:48px;box-shadow:0 4px 0 #0f2a02}
+
+/* extra: filtros */
+.upsell{display:grid;grid-template-columns:auto 56px minmax(0,1fr) auto;gap:12px;align-items:center;margin-top:16px;border:2px dashed var(--line);border-radius:14px;padding:12px 14px;cursor:pointer}
+.upsell input{width:22px;height:22px;accent-color:var(--hot);margin:0}
+.upsell svg{width:56px;height:40px}
+.upsell b{display:block;font-size:15px}
+.upsell small{color:var(--mute);font-size:13px}
+.upsell .pr{text-align:right;font-weight:800}
+.upsell .pr s{display:block;color:var(--red);font-weight:500;font-size:13px}
+@media(max-width:480px){.upsell{grid-template-columns:auto minmax(0,1fr) auto}.upsell svg{display:none}}
+/* pagos */
+.pay{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+.pay span{border:1px solid var(--line);background:var(--card);border-radius:6px;height:30px;min-width:50px;padding:0 8px;display:grid;place-items:center;font-size:12px;font-weight:800}
+.pay svg{height:18px}
+/* video */
+.vid{margin-top:22px;background:var(--soft);border-radius:18px;padding:16px}
+.vid h3{font-size:18px;text-align:center}
+.vid p{text-align:center;color:var(--mute);font-size:14px;margin:4px 0 12px}
+.vbox{position:relative;display:block;width:100%;border:0;padding:0;border-radius:12px;overflow:hidden;background:#000;aspect-ratio:16/9}
+.vbox img{width:100%;height:100%;object-fit:cover;opacity:.75;display:block}
+.vbox i{position:absolute;inset:0;margin:auto;width:68px;height:68px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 6px 24px #0006}
+.vbox i::after{content:"";border-left:22px solid var(--co);border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:6px}
+.vbox span{position:absolute;left:12px;bottom:10px;color:#fff;font-size:13px;font-weight:700;background:#0008;padding:3px 8px;border-radius:6px}
+/* cinta */
+.rib{background:#cfe6e3;color:#123c2e;overflow:hidden;white-space:nowrap;font-weight:600;font-size:17px}
+.rib div{display:inline-flex;gap:56px;padding:14px 0;animation:mq 30s linear infinite}
+.rib span::before{content:"✦";margin-right:14px;opacity:.6}
+/* comparativa con fotos */
+.vs{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1fr);margin-top:30px;column-gap:12px;max-width:980px;margin-inline:auto}
+.vs [role=row]>div{padding:4px 10px;display:flex;align-items:center}
+.vs .l{padding:14px 8px}
+.vs .ha,.vs .hb{padding:16px 12px}
+.vs .l{color:var(--mute);font-weight:600;font-size:15px;justify-content:center;text-align:center;border-bottom:1px solid var(--line)}
+.vs .a,.vs .b{background:var(--card);margin:4px 0;border-radius:12px;font-weight:700;gap:8px}
+.vs .a::before{content:"✓";color:var(--tx);font-weight:800}
+.vs .b{color:var(--mute);font-weight:500}.vs .b::before{content:"—"}
+.vs .ha,.vs .hb{flex-direction:column;gap:8px;border-radius:22px 22px 0 0;text-align:center;font-weight:800;font-size:18px;line-height:1.15}
+.vs .ha{background:var(--sel)}.vs .hb{background:var(--line)}
+.vs .ha img,.vs .hb img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.vs .hb small{font-weight:500;font-size:12px;color:var(--mute)}
+.vs .cola{background:var(--sel)}.vs .colb{background:var(--line)}
+.vs .last{border-radius:0 0 22px 22px;padding-top:0}
+@media(max-width:600px){.vs{column-gap:6px}.vs [role=row]>div{padding:4px 5px;font-size:13px}.vs .a,.vs .b{padding:10px 8px!important}.vs .ha,.vs .hb{font-size:15px}}
+/* misión */
+.mis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#cfe6e3;color:#123c2e}
+.mis>div{padding:clamp(32px,6vw,80px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:16px}
+.mis p{font-size:17px;max-width:52ch}
+.mis img{width:100%;height:100%;min-height:320px;object-fit:cover;display:block}
+@media(max-width:800px){.mis{grid-template-columns:minmax(0,1fr)}}
+/* pie oscuro */
+footer.dark{background:#13303d;color:#d8e4e8;border:0;padding:56px max(5vw,16px) 28px}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:36px;max-width:1240px;margin:0 auto}
+@media(max-width:860px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+.fgrid h2{color:#fff;font-size:clamp(26px,3vw,36px)}
+.fgrid h2 em{font-weight:400;color:#8fd0b0}
+.fgrid h3{color:#fff;font-size:16px;margin-bottom:12px}
+.fgrid ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.fgrid a{color:#d8e4e8;text-decoration:none}.fgrid a:hover{color:#fff}
+.nl{display:flex;gap:8px;margin-top:14px}
+.nl input{flex:1;font:inherit;font-size:16px;min-height:48px;border-radius:8px;border:1px solid #ffffff40;background:#ffffff12;color:#fff;padding:0 14px}
+.nl input::placeholder{color:#b9cbd1}
+.nl button{min-height:48px;border:0;border-radius:8px;background:#fff;color:#13303d;font-weight:800;padding:0 18px}
+.fbot{max-width:1240px;margin:36px auto 0;padding-top:20px;border-top:1px solid #ffffff26;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px}
+.fbot .pay{margin:0}
+.fbot .pay span{background:#fff;color:#13303d;border:0}
+/* pop-up cupón */
+.pop{border:0;padding:0;border-radius:18px;max-width:min(760px,calc(100% - 32px));width:100%;box-shadow:0 20px 60px #0007;background:var(--bg);color:var(--ink)}
+.pop::backdrop{background:#0009}
+.pop .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:620px){.pop .in{grid-template-columns:minmax(0,1fr)}.pop .ph{display:none}}
+.pop .tx{padding:32px 26px;text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center}
+.pop .k{color:var(--tx);font-weight:800;font-size:13px;letter-spacing:.05em}
+.pop h2{color:var(--tx)}
+.pop .big{font-size:clamp(40px,7vw,56px);font-weight:800;line-height:1;color:var(--tx)}
+.pop code{font:inherit;font-weight:800;border:2px dashed var(--tx);border-radius:8px;padding:6px 14px;color:var(--tx)}
+.pop .ph{background:#123c2e}
+.pop .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.pop .go{width:100%;min-height:50px;border:0;border-radius:8px;background:var(--co);color:#fff;font-weight:800;font-size:16px;margin-top:6px}
+.pop .no{background:none;border:0;color:var(--mute);text-decoration:underline;min-height:44px}
+.pop .x{position:absolute;top:8px;right:8px;width:40px;height:40px;border-radius:50%;border:0;background:#fffc;color:#123c2e;font-size:22px;line-height:1;z-index:1}
+
+.toast{position:fixed;left:50%;top:84px;transform:translate(-50%,-20px);opacity:0;background:var(--ink);color:var(--bg);padding:14px 20px;border-radius:14px;font-weight:600;z-index:40;transition:.25s;max-width:calc(100% - 32px);text-align:center;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+
+<div class="ann" aria-label="Ventajas de compra"><div>
+<span>Envío gratis a todo el país</span><span>Pago contra entrega disponible</span><span>Garantía de 12 meses</span><span>30 días para devolverla</span>
+<span>Envío gratis a todo el país</span><span>Pago contra entrega disponible</span><span>Garantía de 12 meses</span><span>30 días para devolverla</span>
+</div></div>
+
+<header><div class="wrap">
+<a class="logo" href="#top" aria-label="RGVOLT, inicio">
+<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#123c2e"/><path d="M23 6 11 22h8l-2 12 12-16h-8z" fill="#fff"/><circle cx="31" cy="9" r="3.5" fill="#ff1828"/></svg>
+<span>RG<span style="color:var(--tx)">VOLT</span></span></a>
+<nav aria-label="Secciones"><a href="#uso">Cómo se usa</a><a href="#tecnologia">Tecnología</a><a href="#comparativa">Comparativa</a><a href="#faq">Preguntas</a></nav>
+<button class="cartb" id="cartTop" aria-label="Carrito">Carrito <b id="cartN">0</b></button>
+</div></header>
+
+<div class="timer" role="timer" aria-label="Tiempo restante de la oferta">
+<span>La oferta de hoy termina en</span>
+<div class="t"><span id="hh">00</span><span id="mm">00</span><span id="ss">00</span></div>
+</div>
+
+<main id="top">
+<section class="band"><div class="wrap hero">
+<div>
+<div class="stage">
+<span class="tag">−50% hoy</span>
+<img id="main" src="producto.jpg" alt="Aspiradora de mano RGVOLT en color grafito con botón amarillo" width="1280" height="720">
+</div>
+<div class="thumbs" id="thumbs" aria-label="Galería de fotos"></div>
+</div>
+
+<div>
+<span class="new">Nuevo modelo 2027</span>
+<h1>Migas, polvo y pelos fuera en dos minutos</h1>
+<p class="lead">La aspiradora que cabe en tu mano y llega donde la grande no entra: entre los asientos del auto, las costuras del sofá y el teclado.</p>
+<ul class="ben">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17h18M5 17l2-6h10l2 6M7 21v-4M17 21v-4"/></svg><span><b>Auto y casa siempre limpios</b>, sin cables ni enchufes cerca.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 20 4M14 4h6v6"/></svg><span><b>Llega a cada rincón</b> con la boquilla larga y fina.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span><b>3 niveles de potencia</b>: suave para objetos delicados, máxima para la arena.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/></svg><span><b>Filtro lavable</b>: lo enjuagas, lo secas y vuelve a funcionar.</span></li>
+</ul>
+<div class="stock"><i></i>En stock · sale hoy mismo</div>
+<div class="packs" id="packs" role="group" aria-label="Elige tu pack"></div>
+<label class="upsell" for="upsell">
+<input type="checkbox" id="upsell">
+<svg viewBox="0 0 56 40" aria-hidden="true"><g fill="#f4f6f5" stroke="#9aa8a4" stroke-width="1.5"><rect x="3" y="8" width="14" height="26" rx="3"/><rect x="21" y="8" width="14" height="26" rx="3"/><rect x="39" y="8" width="14" height="26" rx="3"/></g><g stroke="#c5cfcc" stroke-width="1.5"><path d="M7 10v22M11 10v22M14 10v22M25 10v22M29 10v22M32 10v22M43 10v22M47 10v22M50 10v22"/></g></svg>
+<span><b>Añade 3 filtros de repuesto</b><small>Para tener siempre uno limpio</small></span>
+<span class="pr" id="upP"></span>
+</label>
+<button class="buy" id="buy">Añadir al carrito · <span id="buyP"></span></button>
+<div class="trust">
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h13v10H1zM14 10h4l3 3v3h-7M5 19a2 2 0 1 0 0-.1M17 19a2 2 0 1 0 0-.1"/></svg>Envío gratis</div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>Garantía 12 meses</div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg>30 días de devolución</div>
+</div>
+<div class="pay" aria-label="Medios de pago">
+<span aria-label="Visa" style="color:#1a1f71;font-style:italic">VISA</span>
+<span aria-label="Mastercard"><svg viewBox="0 0 34 20" aria-hidden="true"><circle cx="12" cy="10" r="8" fill="#eb001b"/><circle cx="22" cy="10" r="8" fill="#f79e1b" fill-opacity=".9"/></svg></span>
+<span aria-label="American Express" style="background:#1f72cd;color:#fff;border-color:#1f72cd">AMEX</span>
+<span>Transferencia</span>
+<span>Contra entrega</span>
+</div>
+<div class="vid">
+<h3>Cómo usar tu RGVOLT</h3>
+<p>Accesorios, modo aspirar y modo soplar en menos de un minuto.</p>
+<button class="vbox" id="vbox" type="button" aria-label="Reproducir vídeo de uso"><img src="escritorio.jpg" alt="" loading="lazy"><i></i><span>Tu vídeo aquí</span></button>
+</div>
+<p class="sample">Precios, condiciones y especificaciones de ejemplo: cámbialos por los tuyos.</p>
+</div>
+</div></section>
+
+<section class="band" id="uso" style="background:var(--soft)"><div class="wrap">
+<h2>Lista en 10 segundos</h2>
+<p class="lead">Sin montar nada, sin bolsas, sin buscar enchufe.</p>
+<div class="steps">
+<div class="step"><div class="n">1</div><h3>Elige el accesorio</h3><p>Boquilla fina para ranuras, cepillo para telas o pico ancho para el suelo del auto.</p></div>
+<div class="step"><div class="n">2</div><h3>Pulsa y aspira</h3><p>Sube la potencia según la suciedad. Gíralo y cambia a modo soplador para el polvo de los rincones.</p></div>
+<div class="step"><div class="n">3</div><h3>Vacía de un clic</h3><p>Abre el depósito sobre la basura, enjuaga el filtro cuando haga falta y cárgala por USB‑C.</p></div>
+</div>
+</div></section>
+
+<section class="band specs" id="tecnologia"><div class="wrap">
+<h2>Pequeña por fuera, potente por dentro</h2>
+<p class="lead">Un motor sin escobillas que mantiene la succión estable de principio a fin de la carga.</p>
+<div class="figs">
+<div class="fig"><b>150 W</b><span>motor sin escobillas</span></div>
+<div class="fig"><b>25 min</b><span>de uso en potencia baja</span></div>
+<div class="fig"><b>3</b><span>niveles de potencia</span></div>
+<div class="fig"><b>480 g</b><span>se usa con una mano</span></div>
+</div>
+<div class="tech">
+<div><h3>Motor sin escobillas</h3><p>Menos fricción y menos calor: más vida útil y una succión que no cae cuando la batería baja.</p></div>
+<div><h3>Filtro HEPA lavable</h3><p>Retiene el polvo fino dentro del depósito para que no vuelva al aire. Se lava con agua y se reutiliza.</p></div>
+</div>
+<p class="sample" style="color:#d5e6de">Datos técnicos de ejemplo: pon los de la ficha de tu proveedor.</p>
+</div></section>
+
+<div class="rib" aria-hidden="true"><div>
+<span>Motor sin escobillas</span><span>Aspira y sopla</span><span>Filtro lavable</span><span>7 accesorios incluidos</span><span>Carga USB</span>
+<span>Motor sin escobillas</span><span>Aspira y sopla</span><span>Filtro lavable</span><span>7 accesorios incluidos</span><span>Carga USB</span>
+</div></div>
+
+<section class="band"><div class="wrap">
+<h2>Una sola aspiradora para todo lo pequeño</h2>
+<div class="uses">
+<figure class="use"><img src="auto.jpg" alt="Aspirando migas entre los asientos del auto" loading="lazy" width="1280" height="720"><figcaption><h3>Auto</h3><p>Migas, arena y tierra entre los asientos y en las alfombrillas, con la boquilla larga.</p></figcaption></figure>
+<figure class="use"><img src="sofa.jpg" alt="Quitando pelos de perro de un sofá" loading="lazy" width="1280" height="720"><figcaption><h3>Sofá y mascotas</h3><p>Pelos y polvo en cojines y costuras con el cepillo para tapicería.</p></figcaption></figure>
+<figure class="use"><img src="escritorio.jpg" alt="Soplando el polvo de un teclado" loading="lazy" width="1280" height="720"><figcaption><h3>Escritorio</h3><p>En modo soplador saca el polvo del teclado y de las rejillas del ordenador.</p></figcaption></figure>
+</div>
+</div></section>
+
+<section class="band" id="comparativa" style="background:var(--soft)"><div class="wrap">
+<h2>¿Por qué no una mini aspiradora cualquiera?</h2>
+<p class="lead">Las baratas sin marca se quedan sin fuerza a los cinco minutos y no tienen a quién reclamar.</p>
+<div class="vs" id="vs" role="table" aria-label="Comparativa RGVOLT frente a una mini aspiradora genérica"></div>
+</div></section>
+
+<section class="mis">
+<div>
+<h2>Tu tiempo y tu energía, donde importan</h2>
+<p>Mantener limpio el auto, la casa o el escritorio no debería costarte una tarde. Cada minuto buscando el enchufe o arrastrando la aspiradora grande es un minuto menos para lo que te gusta.</p>
+<p><b>Por eso RGVOLT hace el trabajo pesado por ti</b>: la sacas, limpias y la guardas antes de que se enfríe el café.</p>
+</div>
+<img src="mision.jpg" alt="Aspiradora RGVOLT en el asiento de un auto limpio junto a un café" loading="lazy" width="1280" height="720">
+</section>
+
+<section class="band"><div class="wrap box">
+<div>
+<h2>Todo lo que llega en la caja</h2>
+<p class="lead">7 accesorios para cada rincón, listos desde el primer minuto.</p>
+<ul class="inc">
+<li><b>1</b> Aspiradora RGVOLT</li>
+<li><b>1</b> Boquilla cónica corta</li>
+<li><b>1</b> Boquilla cónica larga</li>
+<li><b>1</b> Boquilla plana para ranuras</li>
+<li><b>1</b> Cepillo para tapicería</li>
+<li><b>2</b> Cepillos de cerdas</li>
+<li><b>1</b> Adaptador redondo</li>
+<li><b>1</b> Cable de carga USB</li>
+</ul>
+</div>
+<img class="flat" src="accesorios.jpg" alt="Aspiradora RGVOLT con sus 7 accesorios y el cable USB" loading="lazy" width="1280" height="720">
+</div></section>
+
+<section class="band" style="background:var(--soft)"><div class="wrap">
+<h2>Lo que dicen nuestros clientes</h2>
+<div class="rev">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg>
+<div><h3>Aquí van tus reseñas reales</h3><p>Este bloque está listo para conectar una app de reseñas (Judge.me, Loox o similar) o para pegar opiniones verificadas de tus primeros compradores, con foto si la tienen. No pongas reseñas inventadas: las plataformas de anuncios y pagos las detectan y pueden bloquear la tienda.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="faq"><div class="wrap">
+<h2>Preguntas frecuentes</h2>
+<div class="faq" id="faqList"></div>
+</div></section>
+
+<section class="band final"><div class="wrap">
+<h2>Tu auto y tu casa, limpios sin esfuerzo</h2>
+<p class="lead">Pruébala 30 días. Si no te convence, la devuelves.</p>
+<button class="buy" id="buy2">Quiero la mía · <span id="buyP2"></span></button>
+<div class="guar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>Garantía de 12 meses y compra protegida</div>
+</div></section>
+</main>
+
+<footer class="dark">
+<div class="fgrid">
+<div>
+<a class="logo" href="#top" aria-label="RGVOLT, inicio" style="color:#fff;margin-bottom:18px"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#fff"/><path d="M23 6 11 22h8l-2 12 12-16h-8z" fill="#13303d"/><circle cx="31" cy="9" r="3.5" fill="#ff1828"/></svg>RGVOLT</a>
+<h2>Limpio en minutos, <em>tu día sigue</em></h2>
+</div>
+<div>
+<h3>Ayuda</h3>
+<ul><li><a href="#faq">Envíos y entregas</a></li><li><a href="#faq">Cambios y devoluciones</a></li><li><a href="#faq">Garantía</a></li><li><a href="#faq">Preguntas frecuentes</a></li><li><a href="#top">Contacto</a></li></ul>
+</div>
+<div>
+<h3>Lo nuevo de RGVOLT, primero en tu correo</h3>
+<p style="font-size:15px">Ofertas, lanzamientos y consejos de limpieza. Sin spam.</p>
+<form class="nl" id="nl"><input type="email" id="nlEmail" placeholder="Tu correo electrónico" autocomplete="email" aria-label="Tu correo electrónico" required><button type="submit">Suscribirme</button></form>
+</div>
+</div>
+<div class="fbot">
+<span>© 2026 RGVOLT. Todos los derechos reservados.</span>
+<div class="pay" aria-label="Medios de pago"><span style="color:#1a1f71;font-style:italic">VISA</span><span><svg viewBox="0 0 34 20" aria-hidden="true"><circle cx="12" cy="10" r="8" fill="#eb001b"/><circle cx="22" cy="10" r="8" fill="#f79e1b" fill-opacity=".9"/></svg></span><span style="background:#1f72cd;color:#fff">AMEX</span></div>
+</div>
+</footer>
+
+<dialog class="pop" id="pop" aria-label="Cupón de descuento">
+<button class="x" id="popX" type="button" aria-label="Cerrar">×</button>
+<div class="in">
+<div class="tx">
+<span class="k">✦ REGALO DE BIENVENIDA ✦</span>
+<h2>Te regalamos</h2>
+<div class="big">10% OFF</div>
+<p>En tu primera compra. Válido solo hoy.</p>
+<code id="code">RGVOLT10</code>
+<button class="go" id="popGo" type="button">Quiero mi cupón</button>
+<button class="no" id="popNo" type="button">Seguir mirando</button>
+<p class="sample" style="margin:0">Cupón de ejemplo: créalo igual en tu tienda.</p>
+</div>
+<div class="ph"><img src="sofa.jpg" alt="" loading="lazy"></div>
+</div>
+</dialog>
+
+<div class="sticky" id="sticky"><div><span id="stN"></span><b id="stP"></b></div><button class="buy" id="buy3">Comprar</button></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const packs=[
+ {id:'p1',name:'1 aspiradora',sub:'Envío gratis',gift:'+ 1 filtro de repuesto gratis',price:49990,old:99990,off:'Ahorras 50%'},
+ {id:'p2',name:'2 aspiradoras',sub:'Una para el auto y otra para casa',gift:'+ 2 filtros y funda extra gratis',price:84990,old:199980,off:'Más vendido · −58%'},
+ {id:'p3',name:'3 aspiradoras',sub:'Ideal para regalar',gift:'+ 3 filtros y 3 fundas gratis',price:119990,old:299970,off:'−60%'}
+];
+const fmt=n=>'$'+n.toLocaleString('es-AR');
+let sel='p2',cart=0;
+const draw=()=>{
+ $('packs').innerHTML=packs.map(p=>`<button class="pack" type="button" data-id="${p.id}" aria-pressed="${p.id===sel}">
+ <span class="off">${p.off}</span><span class="dot"></span>
+ <span><strong>${p.name}</strong><small>${p.sub}</small><small class="gift">${p.gift}</small></span>
+ <span class="pr"><b>${fmt(p.price)}</b><s>${fmt(p.old)}</s></span></button>`).join('');
+ const p=packs.find(x=>x.id===sel);
+ $('buyP').textContent=$('buyP2').textContent=fmt(p.price);
+ $('stN').textContent=p.name;$('stP').textContent=fmt(p.price);
+};
+$('packs').addEventListener('click',e=>{const b=e.target.closest('.pack');if(b){sel=b.dataset.id;draw()}});
+draw();
+
+const pics=[['producto','Foto de estudio'],['accesorios','Accesorios'],['auto','En el auto'],['sofa','En el sofá'],['escritorio','Modo soplador']];
+$('thumbs').innerHTML=pics.map(([f,a],i)=>`<button type="button" data-f="${f}" aria-label="${a}" aria-current="${i===0}"><img src="${f}.jpg" alt=""></button>`).join('');
+$('thumbs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('main').src=''+b.dataset.f+'.jpg';$('main').alt=b.getAttribute('aria-label');$('thumbs').querySelectorAll('button').forEach(x=>x.setAttribute('aria-current',x===b))});
+let tt;
+const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2600)};
+const up={price:9990,old:14990};
+$('upP').innerHTML=fmt(up.price)+'<s>'+fmt(up.old)+'</s>';
+const add=()=>{const p=packs.find(x=>x.id===sel),u=$('upsell').checked;cart+=u?2:1;$('cartN').textContent=cart;toast(p.name+(u?' + 3 filtros':'')+' añadido al carrito (demo: aquí va tu pasarela de pago)')};
+$('vbox').addEventListener('click',()=>toast('Aquí se reproduce tu vídeo de uso: pásame el MP4 y lo coloco'));
+$('nl').addEventListener('submit',e=>{e.preventDefault();e.target.reset();toast('¡Gracias! (demo: el envío de correos se conecta en tu tienda)')});
+
+const rows=[['Motor','Sin escobillas, 150 W','Con escobillas, sin dato'],['Autonomía','Hasta 25 min','No informada'],['Potencias','3 niveles + soplador','1 nivel'],['Accesorios','7 incluidos','1 o 2'],['Garantía','12 meses, atención local','Según el vendedor']];
+$('vs').innerHTML=`<div role="row" style="display:contents"><div class="l" role="columnheader" style="border:0"></div><div class="ha" role="columnheader"><img src="producto.jpg" alt="">RGVOLT</div><div class="hb" role="columnheader"><img src="generica.jpg" alt="">Mini aspiradora genérica<small>Imagen ilustrativa</small></div></div>`+
+ rows.map(([l,a,b],i)=>{const z=i===rows.length-1?' last':'';return `<div role="row" style="display:contents"><div class="l" role="rowheader">${l}</div><div class="cola${z}" role="cell"><div class="a" style="width:100%;padding:12px">${a}</div></div><div class="colb${z}" role="cell"><div class="b" style="width:100%;padding:12px">${b}</div></div></div>`}).join('');
+
+const pop=$('pop');let shown=false;
+const seen=()=>{try{return sessionStorage.getItem('rgPop')}catch(e){return null}};
+const openPop=()=>{if(shown||seen()||!pop.showModal)return;shown=true;try{sessionStorage.setItem('rgPop','1')}catch(e){}pop.showModal()};
+const closePop=()=>pop.close();
+['popX','popNo'].forEach(i=>$(i).addEventListener('click',closePop));
+pop.addEventListener('click',e=>{if(e.target===pop)closePop()});
+$('popGo').addEventListener('click',async()=>{const c=$('code').textContent;try{await navigator.clipboard.writeText(c);toast('Cupón '+c+' copiado: úsalo al pagar')}catch(e){toast('Tu cupón: '+c)}closePop()});
+const onScroll=()=>{if(scrollY>(document.body.scrollHeight-innerHeight)*.45){openPop();removeEventListener('scroll',onScroll)}};
+addEventListener('scroll',onScroll,{passive:true});
+setTimeout(openPop,40000);
+['buy','buy2','buy3'].forEach(i=>$(i).addEventListener('click',add));
+$('cartTop').addEventListener('click',()=>toast(cart?`Tienes ${cart} pack(s) en el carrito`:'Tu carrito está vacío'));
+
+const tick=()=>{const n=new Date(),e=new Date(n);e.setHours(24,0,0,0);let s=Math.max(0,Math.floor((e-n)/1000));
+ const p=v=>String(v).padStart(2,'0');$('hh').textContent=p(Math.floor(s/3600));$('mm').textContent=p(Math.floor(s%3600/60));$('ss').textContent=p(s%60)};
+tick();setInterval(tick,1000);
+
+const faqs=[
+ ['¿Sirve para el auto y para la casa?','Sí. Está pensada para limpiezas rápidas de migas, polvo, arena y pelos en el auto, el sofá, la cama, el escritorio y los rincones de casa.'],
+ ['¿También sopla?','Sí. Colocando el accesorio en la salida de aire funciona como soplador: útil para teclados, rejillas de ventilación y rincones donde el polvo no se deja aspirar.'],
+ ['¿Cuánto dura la batería y cómo se carga?','Hasta 25 minutos en potencia baja y menos en la máxima. Se carga con el cable USB‑C incluido en unas 3 horas, con cualquier cargador de móvil.'],
+ ['¿Sirve para pelos de mascota?','Recoge bien el pelo suelto de superficies y rincones. En telas, usa el cepillo y trabaja por zonas: el resultado depende de cuánto se agarre el pelo al tejido.'],
+ ['¿Puedo aspirar líquidos?','No. Úsala solo con suciedad seca. No aspires agua, ceniza caliente ni materiales inflamables, y asegúrate de que el filtro esté seco antes de colocarlo.'],
+ ['¿Cómo se limpia el filtro?','Vacía el depósito, saca el filtro, enjuágalo con agua y déjalo secar por completo. Mientras se seca puedes usar el filtro de repuesto.'],
+ ['¿Cuánto tarda el envío?','Sale el mismo día si compras antes de las 14 h. Recibirás el número de seguimiento por correo y WhatsApp.'],
+ ['¿Y si no me gusta?','Tienes 30 días para devolverla y 12 meses de garantía ante cualquier defecto de fábrica.']
+];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('faqList').innerHTML=faqs.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
+
+const st=$('sticky'),hb=$('buy');
+const io=new IntersectionObserver(([en])=>st.classList.toggle('on',!en.isIntersecting&&en.boundingClientRect.top<0));
+io.observe(hb);
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
